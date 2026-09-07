@@ -1,18 +1,23 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { copy } from '../content'
+import { detectLocale, savedLocale, saveLocale, resolveRegionLocale } from '../lib/locale'
 import type { Locale, PageId } from '../types'
 
-export function detectLocale(): Locale {
-  try {
-    const saved = localStorage.getItem('ranto-global-lang')
-    if (saved && ['en', 'ja', 'th', 'zh'].includes(saved)) return saved as Locale
-  } catch { /* Language detection still works when storage is unavailable. */ }
-  const language = navigator.language.toLowerCase().split('-')[0]
-  return ['zh', 'ja', 'th'].includes(language) ? language as Locale : 'en'
-}
-
 export function useCopy(page: PageId = 'home') {
-  const [locale, setLocale] = useState<Locale>(detectLocale)
+  const [locale, updateLocale] = useState<Locale>(detectLocale)
+  const manualChoice = useRef(false)
+  const setLocale = (value: Locale) => {
+    manualChoice.current = true
+    saveLocale(value)
+    updateLocale(value)
+  }
+  useEffect(() => {
+    let active = true
+    void resolveRegionLocale().then(value => {
+      if (active && value && !manualChoice.current && !savedLocale()) updateLocale(value)
+    })
+    return () => { active = false }
+  }, [])
   const t = copy[locale]
   useEffect(() => {
     const frame = requestAnimationFrame(() => {
@@ -31,7 +36,6 @@ export function useCopy(page: PageId = 'home') {
       ['meta[property="og:description"]', t.meta[page].description],
     ]
     values.forEach(([selector, value]) => document.querySelector(selector)?.setAttribute('content', value))
-    try { localStorage.setItem('ranto-global-lang', locale) } catch { /* private mode */ }
   }, [locale, page, t])
   return { locale, setLocale, t }
 }

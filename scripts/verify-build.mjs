@@ -289,8 +289,10 @@ try {
     const fields = flatten(copy[locale])
     if (fields.map(([key]) => key).sort().join('|') !== expectedFields) errors.add(locale + ': Incomplete translation structure')
     if (fields.some(([, value]) => !value.trim())) errors.add(locale + ': Empty translated content')
+    if (fields.some(([key, value]) => key === 'productUI.comingSoon' || /FDA|notification|申报|届出|แจ้งข้อเท็จจริง|即将上市|発売予定|กำลังจะเปิดตัว/i.test(value))) errors.add(locale + ': Retired product status or public notification copy remains')
   }
   await collectFiles(outputDir)
+  for (const file of files) if (/product-notifications|images\/evidence|notification-redacted/.test(label(file))) fail(file, 'Retired public document must not ship')
   await Promise.all(Object.entries(pages).map(([filename, page]) => checkHtml(path.join(outputDir, filename), page)))
   await checkReference('./.nojekyll', path.join(outputDir, 'index.html'))
   for (const file of files) {

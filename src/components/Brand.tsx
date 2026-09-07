@@ -22,7 +22,7 @@ export function ProductFamily({ t, compact = false }: { t: SiteCopy; compact?: b
 export function ProductCards({ t, onSelect }: { t: SiteCopy; onSelect?: (id: ProductId) => void }) {
   return <div className="product-grid">{productIds.map(id => {
     const product = t.products[id]
-    const content = <><div className={`product-card-image product-card-image--${id}`}><Packshot id={id} name={product.name} /></div><div className="product-card-meta"><span>{product.category}</span><span>{products[id].volume}</span></div><div className="product-card-heading"><h3>{product.name}</h3><ArrowUpRight size={22} strokeWidth={1.5} /></div><p className="product-card-copy">{product.short}</p><span className="availability">{t.productUI[products[id].status]}</span></>
+    const content = <><div className={`product-card-image product-card-image--${id}`}><Packshot id={id} name={product.name} /></div><div className="product-card-meta"><span>{product.category}</span><span>{products[id].volume}</span></div><div className="product-card-heading"><h3>{product.name}</h3><ArrowUpRight size={22} strokeWidth={1.5} /></div><p className="product-card-copy">{product.short}</p></>
     return onSelect ? <button key={id} className="product-card" onClick={() => onSelect(id)} aria-label={`${t.productUI.details}: ${product.name}`}>{content}</button> : <a key={id} className="product-card" href={`./products.html#${id}`}>{content}</a>
   })}</div>
 }

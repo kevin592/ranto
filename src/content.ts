@@ -63,7 +63,8 @@ const visualCopy: Record<Locale, SiteCopy['visual']> = {
       "lingerie": "Laundry setting"
     },
     "spaceTitle": "Order, through small details.",
-    "spaceBody": "Clear counters, folded fabrics and tools set in place are visual references for the RANTO idea of care. This concept scene expresses that inspiration."
+    "spaceBody": "Clear counters, folded fabrics and tools set in place are visual references for the RANTO idea of care. This concept scene expresses that inspiration.",
+    "designReference": "Packaging design reference"
   },
   "zh": {
     "conceptCaption": "概念场景图 · 表达护理与居家灵感",
@@ -124,7 +125,8 @@ const visualCopy: Record<Locale, SiteCopy['visual']> = {
       "lingerie": "洗衣场景"
     },
     "spaceTitle": "秩序，藏在小细节里。",
-    "spaceBody": "清楚的台面、叠好的织物、放置有序的工具，是 RANTO 护理理念的视觉参照。这张概念场景表达的是这份灵感。"
+    "spaceBody": "清楚的台面、叠好的织物、放置有序的工具，是 RANTO 护理理念的视觉参照。这张概念场景表达的是这份灵感。",
+    "designReference": "包装设计参考"
   },
   "th": {
     "conceptCaption": "ภาพแนวคิด · สื่อแรงบันดาลใจในการดูแลและชีวิตที่บ้าน",
@@ -185,7 +187,8 @@ const visualCopy: Record<Locale, SiteCopy['visual']> = {
       "lingerie": "บรรยากาศการดูแลผ้า"
     },
     "spaceTitle": "ความเป็นระเบียบในรายละเอียด",
-    "spaceBody": "เคาน์เตอร์ที่จัดไว้เรียบร้อย ผ้าที่พับไว้ และเครื่องมือที่วางเป็นที่ คือภาพอ้างอิงแนวคิดการดูแลของ RANTO ภาพแนวคิดนี้สื่อถึงแรงบันดาลใจดังกล่าว"
+    "spaceBody": "เคาน์เตอร์ที่จัดไว้เรียบร้อย ผ้าที่พับไว้ และเครื่องมือที่วางเป็นที่ คือภาพอ้างอิงแนวคิดการดูแลของ RANTO ภาพแนวคิดนี้สื่อถึงแรงบันดาลใจดังกล่าว",
+    "designReference": "เอกสารอ้างอิงการออกแบบบรรจุภัณฑ์"
   },
   "ja": {
     "conceptCaption": "コンセプトシーン · ケアと住まいの着想を表現",
@@ -246,7 +249,8 @@ const visualCopy: Record<Locale, SiteCopy['visual']> = {
       "lingerie": "洗濯のシーン"
     },
     "spaceTitle": "細部から生まれる秩序。",
-    "spaceBody": "整えたカウンター、畳んだ布、定位置にある道具。RANTO のケアの考え方を表す視覚的な着想を、このコンセプトシーンに込めています。"
+    "spaceBody": "整えたカウンター、畳んだ布、定位置にある道具。RANTO のケアの考え方を表す視覚的な着想を、このコンセプトシーンに込めています。",
+    "designReference": "パッケージのデザイン参考"
   }
 }
 
@@ -351,35 +355,7 @@ const en: CoreCopy = {
   },
   "quality": {
     "title": "Details you can check.",
-    "intro": "Explore the packaging and product-specific documents behind the first collection.",
-    "items": [
-      {
-        "title": "Product identity",
-        "body": "Compare the product name, intended use and 500 ml pack shown on its page."
-      },
-      {
-        "title": "A closer view",
-        "body": "Inspect the bottle, closure and label through the full-size packaging image."
-      },
-      {
-        "title": "Product-specific records",
-        "body": "Read the available notification information for the multipurpose cleaner and lingerie detergent."
-      },
-      {
-        "title": "The instructions on your pack",
-        "body": "For directions and precautions, follow the final pack supplied with your product."
-      }
-    ],
-    "readLabelTitle": "Before you use the product.",
-    "readLabelBody": "Read the directions and precautions on the final pack, and check the care guidance for the surface or garment.",
-    "evidenceTitle": "Product documents",
-    "evidenceIntro": "Selected information from product notifications and packaging design references.",
-    "evidenceScope": "Notifications record submitted product information; they are not efficacy tests or performance certifications. Listed key ingredients are not the complete formula. Design references show the proposed pack.",
-    "evidenceOpen": "View document excerpt",
-    "evidenceTypes": {
-      "notification": "Product notification",
-      "design": "Packaging design reference"
-    }
+    "intro": "Explore the bottles, spray heads and labels that shape RANTO’s approach to everyday care."
   },
   "global": {
     "title": "Japanese inspiration. A Thai launch.",
@@ -387,7 +363,7 @@ const en: CoreCopy = {
     "visionTitle": "Where we hope to go",
     "visionBody": "We hope to reach more homes over time. For now, our focus is preparing the first three products for Thailand.",
     "marketTitle": "Three products in preparation",
-    "marketBody": "All three are 500 ml and coming soon. Launch and purchase information will be published on this website.",
+    "marketBody": "Three 500 ml products cover household cleaning, bathroom care and intimate laundry. Explore their individual uses and directions on the product page.",
     "languagesTitle": "One collection, four languages",
     "languagesBody": "Read the same product collection in English, Chinese, Thai or Japanese."
   },
@@ -410,13 +386,12 @@ const en: CoreCopy = {
       "Launch dates and purchase information",
       "Official consumer and business contact details"
     ],
-    "availability": "Three 500 ml products are coming soon in Thailand. Launch and purchase information will be added to this website."
+    "availability": "Purchase channels and related information will be shared through updates on this website."
   },
   "productUI": {
     "title": "The first collection.",
     "intro": "Three 500 ml products for everyday household cleaning, the bathroom and lingerie laundry.",
     "details": "View product",
-    "comingSoon": "Coming soon",
     "volume": "Volume",
     "usage": "Intended use",
     "category": "Category",
@@ -426,7 +401,7 @@ const en: CoreCopy = {
     "packView": "Product preview",
     "fullImage": "View full-size packaging",
     "labelNote": "Product images show the planned packaging. Follow the information on the final pack.",
-    "ingredients": "Key ingredients listed in the notification",
+    "ingredients": "Key ingredients",
     "suitability": "Use information",
     "technicalTitle": "Product information",
     "gallery": {
@@ -486,11 +461,11 @@ const en: CoreCopy = {
   "meta": {
     "home": {
       "title": "RANTO | Clean spaces. Considered care.",
-      "description": "Cleaning and fabric care for Thai homes, inspired by the attention to detail in Japanese salons and spas. Three 500 ml products coming soon."
+      "description": "Explore three 500 ml RANTO home-care products: Multi-Purpose Cleaner, Bathroom Cleaner and Lingerie Laundry Detergent, with uses, packaging details and directions."
     },
     "products": {
       "title": "Products | RANTO",
-      "description": "Explore three 500 ml RANTO home-care products. Multi-Purpose Cleaner, Bathroom Cleaner and Lingerie Laundry Detergent are coming soon."
+      "description": "Explore three 500 ml RANTO home-care products: Multi-Purpose Cleaner, Bathroom Cleaner and Lingerie Laundry Detergent, with uses, packaging details and directions."
     },
     "quality": {
       "title": "Our approach | RANTO",
@@ -581,8 +556,8 @@ const en: CoreCopy = {
         "body": "Choose by the task: Multi-Purpose Cleaner for its stated household uses, Bathroom Cleaner for the bathroom, or Lingerie Laundry Detergent for lingerie. Read the pack for specific directions and suitability."
       },
       {
-        "title": "When can I buy the collection?",
-        "body": "The first three 500 ml products are coming soon in Thailand. Launch dates and purchase information will be published on this website."
+        "title": "Where can I find purchase information?",
+        "body": "Purchase channels and related information will be shared through updates on this website."
       },
       {
         "title": "Where will product and contact information appear?",
@@ -704,35 +679,7 @@ const zh: CoreCopy = {
   },
   "quality": {
     "title": "细节，有处可查。",
-    "intro": "了解首发系列的包装设计，以及各款产品对应的资料。",
-    "items": [
-      {
-        "title": "产品身份",
-        "body": "对照产品名称、指定用途与页面所示的 500 ml 包装。"
-      },
-      {
-        "title": "近看包装",
-        "body": "通过完整包装图查看瓶身、开盖方式与标签细节。"
-      },
-      {
-        "title": "每款对应的记录",
-        "body": "查看多功能清洁剂与内衣洗衣液已有的产品申报信息。"
-      },
-      {
-        "title": "手中的使用说明",
-        "body": "使用方法与注意事项，请遵循随实际产品提供的最终包装说明。"
-      }
-    ],
-    "readLabelTitle": "使用之前，读包装。",
-    "readLabelBody": "请阅读最终包装上的使用方法与注意事项，也查看所清洁表面或衣物的护理指引。",
-    "evidenceTitle": "产品资料",
-    "evidenceIntro": "来自产品事实申报与包装设计参考资料的相关摘录。",
-    "evidenceScope": "申报资料记录所提交的产品信息，不是功效检测或性能认证。所列主要成分不是完整配方；设计参考呈现的是包装方案。",
-    "evidenceOpen": "查看资料摘录",
-    "evidenceTypes": {
-      "notification": "产品事实申报资料",
-      "design": "包装设计参考"
-    }
+    "intro": "从瓶型、喷头到标签，了解 RANTO 对日常护理细节的考虑。"
   },
   "global": {
     "title": "日本灵感，泰国首发。",
@@ -740,7 +687,7 @@ const zh: CoreCopy = {
     "visionTitle": "未来的方向",
     "visionBody": "我们希望未来走进更多家庭。当前的重点，是准备在泰国推出首批三款产品。",
     "marketTitle": "三款新品筹备中",
-    "marketBody": "三款容量均为 500 ml，即将上市。发布与购买信息将在本网站公布。",
+    "marketBody": "三款产品容量均为 500 ml，分别用于家居清洁、浴室护理和贴身衣物洗护。产品页提供各款用途与使用说明。",
     "languagesTitle": "同一套系列，四种语言",
     "languagesBody": "你可以用英文、中文、泰文或日文，了解同一套产品系列。"
   },
@@ -763,13 +710,12 @@ const zh: CoreCopy = {
       "上市日期与购买信息",
       "消费者与商务合作的官方联系方式"
     ],
-    "availability": "三款 500 ml 产品即将在泰国上市，发布与购买信息将更新于本网站。"
+    "availability": "购买渠道与相关信息请关注本网站后续更新。"
   },
   "productUI": {
     "title": "首发产品系列。",
     "intro": "三款 500 ml 产品，分别用于日常家居清洁、浴室清洁和贴身衣物洗护。",
     "details": "查看产品",
-    "comingSoon": "即将上市",
     "volume": "容量",
     "usage": "产品用途",
     "category": "所属品类",
@@ -779,7 +725,7 @@ const zh: CoreCopy = {
     "packView": "产品预览",
     "fullImage": "查看完整包装图",
     "labelNote": "产品图片为计划包装的预览，实际使用请以最终包装信息为准。",
-    "ingredients": "申报所列主要成分",
+    "ingredients": "主要成分",
     "suitability": "用途说明",
     "technicalTitle": "产品信息",
     "gallery": {
@@ -839,11 +785,11 @@ const zh: CoreCopy = {
   "meta": {
     "home": {
       "title": "RANTO | 整洁有序，照顾入微",
-      "description": "以日本沙龙与 SPA 的细致照顾为灵感，为泰国家庭带来日常清洁与织物护理。首发三款 500 ml 产品即将上市。"
+      "description": "探索 RANTO 三款 500 ml 家居护理产品：多功能清洁剂、浴室清洁剂与内衣洗衣液，了解用途、包装细节与使用方法。"
     },
     "products": {
       "title": "产品系列 | RANTO",
-      "description": "探索 RANTO 三款 500 ml 家居护理产品。多功能清洁剂、浴室清洁剂与内衣洗衣液即将上市。"
+      "description": "探索 RANTO 三款 500 ml 家居护理产品：多功能清洁剂、浴室清洁剂与内衣洗衣液，了解用途、包装细节与使用方法。"
     },
     "quality": {
       "title": "品牌理念 | RANTO",
@@ -934,8 +880,8 @@ const zh: CoreCopy = {
         "body": "按用途选择：多功能清洁剂用于包装所列的家居清洁，浴室清洁剂用于浴室，内衣洗衣液用于贴身衣物。具体使用方法与适用性，请阅读包装。"
       },
       {
-        "title": "什么时候可以买到？",
-        "body": "首发三款 500 ml 产品即将在泰国上市，具体日期与购买信息将在本网站公布。"
+        "title": "在哪里了解购买信息？",
+        "body": "购买渠道与相关信息请关注本网站后续更新。"
       },
       {
         "title": "在哪里查看产品与联系信息？",
@@ -1057,35 +1003,7 @@ const th: CoreCopy = {
   },
   "quality": {
     "title": "รายละเอียดที่ตรวจดูได้",
-    "intro": "รู้จักบรรจุภัณฑ์และเอกสารเฉพาะผลิตภัณฑ์ของคอลเลกชันแรก",
-    "items": [
-      {
-        "title": "ข้อมูลประจำผลิตภัณฑ์",
-        "body": "เปรียบเทียบชื่อ วัตถุประสงค์การใช้งาน และบรรจุภัณฑ์ขนาด 500 มล. ที่แสดงบนหน้าแต่ละผลิตภัณฑ์"
-      },
-      {
-        "title": "ดูบรรจุภัณฑ์ใกล้ขึ้น",
-        "body": "เปิดภาพขนาดเต็มเพื่อดูขวด ฝา และรายละเอียดฉลาก"
-      },
-      {
-        "title": "เอกสารของแต่ละรายการ",
-        "body": "อ่านข้อมูลการแจ้งข้อเท็จจริงที่มีสำหรับผลิตภัณฑ์อเนกประสงค์และผลิตภัณฑ์ซักชุดชั้นใน"
-      },
-      {
-        "title": "วิธีใช้บนขวดที่มี",
-        "body": "ปฏิบัติตามวิธีใช้และคำเตือนบนบรรจุภัณฑ์จริงที่มากับผลิตภัณฑ์"
-      }
-    ],
-    "readLabelTitle": "อ่านฉลากก่อนใช้งาน",
-    "readLabelBody": "อ่านวิธีใช้และคำเตือนบนบรรจุภัณฑ์จริง พร้อมตรวจสอบคำแนะนำการดูแลพื้นผิวหรือเสื้อผ้า",
-    "evidenceTitle": "เอกสารผลิตภัณฑ์",
-    "evidenceIntro": "ข้อมูลบางส่วนจากเอกสารแจ้งข้อเท็จจริงและเอกสารอ้างอิงการออกแบบบรรจุภัณฑ์",
-    "evidenceScope": "เอกสารแจ้งข้อเท็จจริงบันทึกข้อมูลผลิตภัณฑ์ที่ยื่น ไม่ใช่ผลทดสอบหรือใบรับรองประสิทธิภาพ รายการสารสำคัญไม่ใช่สูตรทั้งหมด ส่วนเอกสารการออกแบบแสดงแนวทางบรรจุภัณฑ์",
-    "evidenceOpen": "ดูข้อมูลจากเอกสาร",
-    "evidenceTypes": {
-      "notification": "เอกสารแจ้งข้อเท็จจริง",
-      "design": "เอกสารอ้างอิงการออกแบบบรรจุภัณฑ์"
-    }
+    "intro": "สำรวจขวด หัวสเปรย์ และฉลาก ที่สะท้อนความใส่ใจของ RANTO ในการดูแลทุกวัน"
   },
   "global": {
     "title": "แรงบันดาลใจจากญี่ปุ่น เปิดตัวที่ไทย",
@@ -1093,7 +1011,7 @@ const th: CoreCopy = {
     "visionTitle": "สิ่งที่มองไว้ในอนาคต",
     "visionBody": "เราหวังว่าจะเข้าถึงบ้านอีกหลายแห่งในอนาคต ขณะนี้เรามุ่งเตรียมผลิตภัณฑ์สามรายการแรกสำหรับประเทศไทย",
     "marketTitle": "เตรียมผลิตภัณฑ์ใหม่ 3 รายการ",
-    "marketBody": "ทุกรายการมีขนาด 500 มล. และกำลังจะเปิดตัว โดยจะประกาศข่าวและข้อมูลการซื้อบนเว็บไซต์นี้",
+    "marketBody": "ผลิตภัณฑ์ทั้งสามขนาด 500 มล. สำหรับทำความสะอาดบ้าน ห้องน้ำ และซักชุดชั้นใน ดูการใช้งานและวิธีใช้ของแต่ละรายการได้ที่หน้าผลิตภัณฑ์",
     "languagesTitle": "คอลเลกชันเดียวใน 4 ภาษา",
     "languagesBody": "อ่านเกี่ยวกับคอลเลกชันเดียวกันได้ในภาษาอังกฤษ จีน ไทย หรือญี่ปุ่น"
   },
@@ -1116,13 +1034,12 @@ const th: CoreCopy = {
       "วันวางจำหน่ายและข้อมูลการซื้อ",
       "ช่องทางติดต่อทางการสำหรับผู้บริโภคและธุรกิจ"
     ],
-    "availability": "ผลิตภัณฑ์ 3 รายการ ขนาด 500 มล. กำลังจะเปิดตัวในไทย โดยจะอัปเดตข่าวและข้อมูลการซื้อบนเว็บไซต์นี้"
+    "availability": "ติดตามข้อมูลช่องทางการซื้อและรายละเอียดที่เกี่ยวข้องได้จากการอัปเดตบนเว็บไซต์นี้"
   },
   "productUI": {
     "title": "คอลเลกชันแรกของเรา",
     "intro": "ผลิตภัณฑ์ขนาด 500 มล. 3 รายการ สำหรับทำความสะอาดบ้าน ห้องน้ำ และซักชุดชั้นใน",
     "details": "ดูผลิตภัณฑ์",
-    "comingSoon": "เร็ว ๆ นี้",
     "volume": "ปริมาณ",
     "usage": "การใช้งาน",
     "category": "ประเภท",
@@ -1132,7 +1049,7 @@ const th: CoreCopy = {
     "packView": "ภาพตัวอย่างผลิตภัณฑ์",
     "fullImage": "ดูภาพบรรจุภัณฑ์ขนาดเต็ม",
     "labelNote": "ภาพแสดงบรรจุภัณฑ์ที่วางแผนไว้ โปรดปฏิบัติตามข้อมูลบนบรรจุภัณฑ์จริง",
-    "ingredients": "สารสำคัญที่ระบุในเอกสารแจ้ง",
+    "ingredients": "สารสำคัญ",
     "suitability": "ข้อมูลการใช้งาน",
     "technicalTitle": "ข้อมูลผลิตภัณฑ์",
     "gallery": {
@@ -1192,11 +1109,11 @@ const th: CoreCopy = {
   "meta": {
     "home": {
       "title": "RANTO | บ้านเป็นระเบียบ ใส่ใจทุกการดูแล",
-      "description": "ผลิตภัณฑ์ทำความสะอาดและดูแลผ้าเพื่อบ้านในไทย แรงบันดาลใจจากความใส่ใจของซาลอนและสปาญี่ปุ่น 3 ผลิตภัณฑ์ ขนาด 500 มล. เร็ว ๆ นี้"
+      "description": "สำรวจผลิตภัณฑ์ RANTO ขนาด 500 มล. ทั้งสามรายการ ได้แก่ ผลิตภัณฑ์ทำความสะอาดอเนกประสงค์ ผลิตภัณฑ์ทำความสะอาดห้องน้ำ และผลิตภัณฑ์ซักชุดชั้นใน พร้อมรายละเอียดบรรจุภัณฑ์และวิธีใช้"
     },
     "products": {
       "title": "ผลิตภัณฑ์ | RANTO",
-      "description": "พบกับผลิตภัณฑ์ RANTO ขนาด 500 มล. 3 รายการ สำหรับบ้าน ห้องน้ำ และชุดชั้นใน เร็ว ๆ นี้"
+      "description": "สำรวจผลิตภัณฑ์ RANTO ขนาด 500 มล. ทั้งสามรายการ ได้แก่ ผลิตภัณฑ์ทำความสะอาดอเนกประสงค์ ผลิตภัณฑ์ทำความสะอาดห้องน้ำ และผลิตภัณฑ์ซักชุดชั้นใน พร้อมรายละเอียดบรรจุภัณฑ์และวิธีใช้"
     },
     "quality": {
       "title": "แนวคิดของเรา | RANTO",
@@ -1287,8 +1204,8 @@ const th: CoreCopy = {
         "body": "เลือกตามงาน: ผลิตภัณฑ์อเนกประสงค์สำหรับงานในบ้านตามฉลาก ผลิตภัณฑ์ห้องน้ำสำหรับห้องน้ำ และผลิตภัณฑ์ซักชุดชั้นในสำหรับชุดชั้นใน อ่านฉลากเพื่อดูวิธีใช้และความเหมาะสมโดยละเอียด"
       },
       {
-        "title": "จะซื้อได้เมื่อไร",
-        "body": "ผลิตภัณฑ์ 3 รายการแรก ขนาด 500 มล. กำลังจะเปิดตัวในไทย โดยจะประกาศวันวางจำหน่ายและข้อมูลการซื้อบนเว็บไซต์นี้"
+        "title": "ดูข้อมูลช่องทางการซื้อได้ที่ไหน?",
+        "body": "ติดตามข้อมูลช่องทางการซื้อและรายละเอียดที่เกี่ยวข้องได้จากการอัปเดตบนเว็บไซต์นี้"
       },
       {
         "title": "จะดูข้อมูลผลิตภัณฑ์และช่องทางติดต่อได้ที่ไหน",
@@ -1410,35 +1327,7 @@ const ja: CoreCopy = {
   },
   "quality": {
     "title": "確かめられる、製品の細部。",
-    "intro": "最初のコレクションのパッケージと、製品ごとの資料をご案内します。",
-    "items": [
-      {
-        "title": "製品を見分ける情報",
-        "body": "各ページで製品名、指定用途、表示されている500 mlパックを比較できます。"
-      },
-      {
-        "title": "パッケージを近くで",
-        "body": "原寸画像を開き、ボトル、キャップ、ラベルの細部をご覧ください。"
-      },
-      {
-        "title": "製品ごとの記録",
-        "body": "多目的クリーナーとランジェリー用洗剤について、届出資料の情報をご覧いただけます。"
-      },
-      {
-        "title": "手元の製品の使い方",
-        "body": "使用方法と注意事項は、実際の製品に付属する最終パッケージの表示に従ってください。"
-      }
-    ],
-    "readLabelTitle": "使う前に、表示を確認。",
-    "readLabelBody": "最終パッケージの使用方法と注意事項を読み、対象の面や衣類のケア方法もご確認ください。",
-    "evidenceTitle": "製品資料",
-    "evidenceIntro": "製品の届出資料とパッケージのデザイン参考から、関連情報を抜粋しています。",
-    "evidenceScope": "届出資料は提出された製品情報の記録であり、効能試験や性能認証ではありません。記載の主要成分は全処方ではなく、デザイン資料はパッケージの提案を示しています。",
-    "evidenceOpen": "資料の抜粋を見る",
-    "evidenceTypes": {
-      "notification": "製品の届出資料",
-      "design": "パッケージのデザイン参考"
-    }
+    "intro": "ボトル、スプレーヘッド、ラベルから、RANTO が日々のケアで大切にする細部をご紹介します。"
   },
   "global": {
     "title": "日本の着想、タイでの発売。",
@@ -1446,7 +1335,7 @@ const ja: CoreCopy = {
     "visionTitle": "これから目指すこと",
     "visionBody": "将来はより多くの住まいへ届けたいと考えています。現在は、タイに向けた最初の3製品の準備に取り組んでいます。",
     "marketTitle": "3つの新製品を準備中",
-    "marketBody": "すべて500 mlで、発売予定です。発売情報と購入方法は、このウェブサイトでご案内します。",
+    "marketBody": "住まいの清掃、浴室のケア、デリケートな衣類の洗濯に対応する3つの製品。容量はすべて500 mlです。用途と使い方は製品ページをご覧ください。",
     "languagesTitle": "同じコレクションを4言語で",
     "languagesBody": "英語、中国語、タイ語、日本語で、同じコレクションをご覧いただけます。"
   },
@@ -1469,13 +1358,12 @@ const ja: CoreCopy = {
       "発売日と購入方法",
       "消費者・ビジネス向けの公式連絡先"
     ],
-    "availability": "タイで3つの500 ml製品を発売予定です。発売情報と購入方法は、このウェブサイトでご案内します。"
+    "availability": "購入先と関連情報は、このウェブサイトの更新でご案内します。"
   },
   "productUI": {
     "title": "最初のコレクション。",
     "intro": "日常の住まいの掃除、浴室の掃除、下着の洗濯に。それぞれの用途に合わせた3つの500 ml製品。",
     "details": "製品を見る",
-    "comingSoon": "発売予定",
     "volume": "内容量",
     "usage": "用途",
     "category": "カテゴリー",
@@ -1485,7 +1373,7 @@ const ja: CoreCopy = {
     "packView": "製品プレビュー",
     "fullImage": "パッケージ画像を原寸で見る",
     "labelNote": "画像は予定しているパッケージのイメージです。ご使用の際は、最終パッケージの表示に従ってください。",
-    "ingredients": "届出に記載された主要成分",
+    "ingredients": "主要成分",
     "suitability": "用途について",
     "technicalTitle": "製品情報",
     "gallery": {
@@ -1545,11 +1433,11 @@ const ja: CoreCopy = {
   "meta": {
     "home": {
       "title": "RANTO | 整った空間に、細やかなケアを",
-      "description": "日本のサロンやスパの心配りに着想を得た、タイの家庭のための住まいと衣類のケア。3つの500 ml製品を発売予定です。"
+      "description": "RANTO の500 ml製品、多目的クリーナー、浴室用クリーナー、ランジェリー用洗剤をご紹介。用途、パッケージの細部、使い方をご覧いただけます。"
     },
     "products": {
       "title": "製品 | RANTO",
-      "description": "RANTO の500 ml製品をご紹介。多目的クリーナー、浴室用クリーナー、ランジェリー用洗剤を発売予定です。"
+      "description": "RANTO の500 ml製品、多目的クリーナー、浴室用クリーナー、ランジェリー用洗剤をご紹介。用途、パッケージの細部、使い方をご覧いただけます。"
     },
     "quality": {
       "title": "大切にすること | RANTO",
@@ -1640,8 +1528,8 @@ const ja: CoreCopy = {
         "body": "用途でお選びください。多目的クリーナーは表示された住まいの掃除に、浴室用クリーナーは浴室に、ランジェリー用洗剤は下着に。詳しい使用方法と適合性はパッケージをご確認ください。"
       },
       {
-        "title": "いつ購入できますか？",
-        "body": "3つの500 ml製品をタイで発売予定です。発売日と購入方法は、このウェブサイトでご案内します。"
+        "title": "購入情報はどこで確認できますか？",
+        "body": "購入先と関連情報は、このウェブサイトの更新でご案内します。"
       },
       {
         "title": "製品情報と連絡先はどこに掲載されますか？",
@@ -1670,95 +1558,18 @@ const ja: CoreCopy = {
 }
 
 const depthCopy: Record<Locale, SiteCopy['depth']> = {
-  "zh": {
-    "home": {
-      "title": "从认识品牌，到看清产品。",
-      "intro": "沿着三个入口，了解系列的设计取舍、对应资料与首发安排。",
-      "items": [
-        {
-          "title": "关于我们的选择",
-          "body": "为什么从厨房、浴室和贴身衣物开始？从护理空间的灵感，看到三款包装如何形成一个系列。"
-        },
-        {
-          "title": "把细节与资料放在一起看",
-          "body": "近看瓶型和标签，再查看对应产品的申报摘录，分清设计信息与产品记录。"
-        },
-        {
-          "title": "关注泰国首发",
-          "body": "了解当前已经展示的内容，以及上市与官方联系信息后续公布的位置。"
-        }
-      ]
-    },
-    "story": {
-      "closingBody": [
-        "一套护理用品，应该容易分辨，也能自然地放进日常。厨房、浴室与贴身衣物分别对应不同的家务，三款产品让这些用途在选择时就清楚可见。",
-        "白色瓶身与蓝绿标识维持系列感，瓶型和正面标签保留各自特点。我们希望这份一致与区别，让日常用品在家里各得其所。"
-      ]
-    },
-    "comparison": {
-      "title": "同样 500 ml，用在不同日常。",
-      "intro": "先按清洁对象选择产品，再查看对应包装与产品说明。容量相同，不代表用途或使用方法相同。",
-      "format": "包装形式",
-      "spray": "扳机喷雾瓶",
-      "bottle": "圆肩翻盖瓶"
-    },
-    "reading": {
-      "title": "一份资料，回答一个具体问题。",
-      "intro": "看产品时，把外观、申报信息和实际使用要求分别核对，会更容易找到需要的答案。",
-      "items": [
-        {
-          "title": "包装图：这是什么产品？",
-          "body": "先看品名、用途和容量，再查看瓶型与开盖方式。当前图片展示包装设计，标签上的全部细节可在产品页放大查看。"
-        },
-        {
-          "title": "申报摘录：对应哪款记录？",
-          "body": "多功能清洁剂对应 สค 99/2569，内衣洗衣液对应 สค 95/2569。查看产品名称、编号和日期，避免把一款资料套用到整个系列。"
-        },
-        {
-          "title": "实际使用：以哪份说明为准？",
-          "body": "请以随实际产品提供的最终包装为准。使用量、操作方式与适用范围要按具体产品核对；衣物还需结合自身洗护标签。"
-        }
-      ]
-    },
-    "preparation": {
-      "title": "首发进展，看得到的每一步。",
-      "intro": "这里按信息是否已经公开，说明目前可以了解什么、后续还会公布什么。",
-      "items": [
-        {
-          "title": "产品预览 · 已提供",
-          "body": "首发三款 500 ml 产品的包装、用途分类和细节预览已在产品页展示。"
-        },
-        {
-          "title": "产品资料 · 已提供两款摘录",
-          "body": "多功能清洁剂和内衣洗衣液的申报摘录可在品牌理念页查看；资料分别对应具体产品。"
-        },
-        {
-          "title": "发售与联系 · 待公布",
-          "body": "正式发售时间、购买入口，以及邮箱、Instagram、Facebook、TikTok 的官方地址，将在准备就绪后更新。"
-        }
-      ]
-    },
-    "business": {
-      "title": "商务联系开放后，可准备这些信息",
-      "items": [
-        "公司或机构名称、所在市场与业务类型。",
-        "希望了解的产品，以及零售、分销、内容或其他合作方向。",
-        "计划覆盖的渠道、地区与时间安排，方便明确沟通范围。"
-      ]
-    }
-  },
   "en": {
     "home": {
       "title": "From the brand to the details.",
-      "intro": "Explore the design choices, product records and plans for our first launch.",
+      "intro": "Start with the intended use, then read the label and directions for each product.",
       "items": [
         {
           "title": "Understand our choices",
           "body": "Why begin with the kitchen, bathroom and lingerie laundry? Follow the inspiration behind the collection and the choices that connect its three packs."
         },
         {
-          "title": "Read the details alongside the records",
-          "body": "Look closely at bottles and labels, then read the relevant notification excerpts. Each source answers a different question."
+          "title": "Explore packaging and use",
+          "body": "Look closely at bottles and labels, then read the product uses, key ingredients and precautions."
         },
         {
           "title": "Follow the Thai launch",
@@ -1780,20 +1591,20 @@ const depthCopy: Record<Locale, SiteCopy['depth']> = {
       "bottle": "Rounded flip-top bottle"
     },
     "reading": {
-      "title": "A specific question for each source.",
-      "intro": "Consider appearance, notified information and practical directions separately to find the answer you need.",
+      "title": "Everyday care, explained through packaging.",
+      "intro": "Start with the intended use, then read the label and directions for each product.",
       "items": [
         {
-          "title": "Packaging: which product is this?",
-          "body": "Start with the name, use and volume, then look at the bottle and closure. The current images show packaging designs; open the full pack view on the product page for a closer look."
+          "title": "Bottle: which care routine?",
+          "body": "The two spray bottles serve their respective household and bathroom cleaning tasks; the flip-top bottle is for intimate laundry. Choose by intended use and avoid mixing products."
         },
         {
-          "title": "Notification: which record applies?",
-          "body": "Multi-Purpose Cleaner corresponds to สค 99/2569 and Lingerie Laundry Detergent to สค 95/2569. Match the product name, reference and date; a record for one product does not cover the whole collection."
+          "title": "Label: what to look for?",
+          "body": "Check the product name, 500 ml volume and intended setting, then read the ingredients and precautions. The packaging design board helps distinguish the products."
         },
         {
-          "title": "In use: which instructions should I follow?",
-          "body": "Follow the final packaging supplied with the actual product. Check the quantity, method and suitability for that product; for garments, also consult the fabric care label."
+          "title": "Use: where to begin?",
+          "body": "Follow the specific product label, including suitable materials, dosage and precautions. Test uncertain surfaces in an inconspicuous area first."
         }
       ]
     },
@@ -1806,8 +1617,8 @@ const depthCopy: Record<Locale, SiteCopy['depth']> = {
           "body": "The three 500 ml launch products can be explored through their packaging, use categories and detail views."
         },
         {
-          "title": "Product records · Two excerpts available",
-          "body": "Notification excerpts for Multi-Purpose Cleaner and Lingerie Laundry Detergent are on the approach page. Each record relates to a specific product."
+          "title": "Packaging details · Available",
+          "body": "Look closely at bottles and labels, then read the product uses, key ingredients and precautions."
         },
         {
           "title": "Release and contacts · To be announced",
@@ -1824,95 +1635,95 @@ const depthCopy: Record<Locale, SiteCopy['depth']> = {
       ]
     }
   },
-  "ja": {
+  "zh": {
     "home": {
-      "title": "ブランドから、製品の細部へ。",
-      "intro": "デザインの選択、製品ごとの資料、最初の発売に向けた案内をご覧ください。",
+      "title": "从认识品牌，到看清产品。",
+      "intro": "先确认产品用途，再读标签和使用说明，让每一步护理更清楚。",
       "items": [
         {
-          "title": "私たちの選択を知る",
-          "body": "なぜキッチン、浴室、下着の洗濯から始めるのか。着想から、3つのパッケージをつなぐ工夫までをご紹介します。"
+          "title": "关于我们的选择",
+          "body": "为什么从厨房、浴室和贴身衣物开始？从护理空间的灵感，看到三款包装如何形成一个系列。"
         },
         {
-          "title": "細部と資料を見比べる",
-          "body": "ボトルとラベルを近くで見たあと、対応する届出の抜粋をご確認ください。デザインと製品記録を分けて読み取れます。"
+          "title": "了解包装与使用",
+          "body": "近看瓶型与标签，了解产品用途、主要成分和使用注意事项。"
         },
         {
-          "title": "タイでの発売に向けて",
-          "body": "現在ご覧いただける情報と、発売や公式連絡先の今後の案内をご確認いただけます。"
+          "title": "关注泰国首发",
+          "body": "了解当前已经展示的内容，以及上市与官方联系信息后续公布的位置。"
         }
       ]
     },
     "story": {
       "closingBody": [
-        "ケア用品は見分けやすく、日々の暮らしになじむものであってほしい。キッチン、浴室、下着の洗濯。それぞれの家事に対応する3つの製品で、選ぶときから用途が伝わることを目指しています。",
-        "白いボトルと青緑のマークでシリーズをつなぎ、ボトルの形と正面ラベルにはそれぞれの特徴を残します。その共通点と違いが、家の中での置き場所を考えるきっかけになります。"
+        "一套护理用品，应该容易分辨，也能自然地放进日常。厨房、浴室与贴身衣物分别对应不同的家务，三款产品让这些用途在选择时就清楚可见。",
+        "白色瓶身与蓝绿标识维持系列感，瓶型和正面标签保留各自特点。我们希望这份一致与区别，让日常用品在家里各得其所。"
       ]
     },
     "comparison": {
-      "title": "同じ500 ml、それぞれの用途。",
-      "intro": "まず洗う対象に合わせて選び、製品ごとの表示と使い方をご確認ください。同じ容量でも、用途や使用方法は異なります。",
-      "format": "容器の形",
-      "spray": "トリガースプレーボトル",
-      "bottle": "丸い肩のフリップトップボトル"
+      "title": "同样 500 ml，用在不同日常。",
+      "intro": "先按清洁对象选择产品，再查看对应包装与产品说明。容量相同，不代表用途或使用方法相同。",
+      "format": "包装形式",
+      "spray": "扳机喷雾瓶",
+      "bottle": "圆肩翻盖瓶"
     },
     "reading": {
-      "title": "資料ごとに、確かめること。",
-      "intro": "外観、届出情報、実際の使い方を分けて確認すると、必要な情報を見つけやすくなります。",
+      "title": "从包装细节，了解日常护理。",
+      "intro": "先确认产品用途，再读标签和使用说明，让每一步护理更清楚。",
       "items": [
         {
-          "title": "パッケージ：どの製品？",
-          "body": "製品名、用途、容量を確認し、容器と開け方をご覧ください。現在の画像はパッケージデザインのプレビューです。製品ページで全体図を拡大できます。"
+          "title": "瓶型：适合哪种护理？",
+          "body": "两款喷雾瓶用于对应的家居与浴室清洁，翻盖瓶用于贴身衣物洗护。根据产品用途选择，避免混用。"
         },
         {
-          "title": "届出：どの記録に対応？",
-          "body": "多目的クリーナーは สค 99/2569、ランジェリー用洗剤は สค 95/2569 に対応します。製品名、番号、日付を照合し、1製品の資料をシリーズ全体に当てはめないでください。"
+          "title": "标签：先看哪些信息？",
+          "body": "核对产品名称、500 ml 容量与使用场景，再查看成分和注意事项。包装设计图版可帮助辨认各款产品。"
         },
         {
-          "title": "使うとき：どの説明に従う？",
-          "body": "実際の製品に付属する最終パッケージの説明に従ってください。使用量、手順、適用範囲は製品ごとに確認し、衣類は洗濯表示も併せてご覧ください。"
+          "title": "使用：如何开始？",
+          "body": "按照具体产品包装说明使用，并留意适用材质、用量与注意事项；遇到不确定的表面，先在不显眼处测试。"
         }
       ]
     },
     "preparation": {
-      "title": "最初の発売に向けた案内。",
-      "intro": "現在公開している情報と、今後お知らせする内容をまとめています。",
+      "title": "首发进展，看得到的每一步。",
+      "intro": "这里按信息是否已经公开，说明目前可以了解什么、后续还会公布什么。",
       "items": [
         {
-          "title": "製品プレビュー · 公開中",
-          "body": "最初の3製品、各500 mlのパッケージ、用途区分、細部を製品ページでご覧いただけます。"
+          "title": "产品预览 · 已提供",
+          "body": "首发三款 500 ml 产品的包装、用途分类和细节预览已在产品页展示。"
         },
         {
-          "title": "製品資料 · 2製品の抜粋を公開",
-          "body": "多目的クリーナーとランジェリー用洗剤の届出抜粋を理念ページに掲載しています。資料はそれぞれの製品に対応しています。"
+          "title": "包装细节 · 已提供",
+          "body": "近看瓶型与标签，了解产品用途、主要成分和使用注意事项。"
         },
         {
-          "title": "発売・連絡先 · 後日ご案内",
-          "body": "発売日、購入先、公式メール、Instagram、Facebook、TikTokの連絡先は、準備が整い次第更新します。"
+          "title": "发售与联系 · 待公布",
+          "body": "正式发售时间、购买入口，以及邮箱、Instagram、Facebook、TikTok 的官方地址，将在准备就绪后更新。"
         }
       ]
     },
     "business": {
-      "title": "今後のお取引のご相談に向けて",
+      "title": "商务联系开放后，可准备这些信息",
       "items": [
-        "会社・団体名、対象市場、事業の種類。",
-        "関心のある製品と、小売・流通・コンテンツなど希望する協業の内容。",
-        "想定する販売経路、地域、時期など、ご相談の範囲が分かる情報。"
+        "公司或机构名称、所在市场与业务类型。",
+        "希望了解的产品，以及零售、分销、内容或其他合作方向。",
+        "计划覆盖的渠道、地区与时间安排，方便明确沟通范围。"
       ]
     }
   },
   "th": {
     "home": {
       "title": "จากเรื่องราวแบรนด์ สู่รายละเอียดผลิตภัณฑ์",
-      "intro": "สำรวจแนวคิดการออกแบบ เอกสารของแต่ละผลิตภัณฑ์ และข้อมูลการเปิดตัวครั้งแรก",
+      "intro": "เริ่มจากเลือกให้ตรงกับการใช้งาน แล้วอ่านฉลากและวิธีใช้ของแต่ละผลิตภัณฑ์",
       "items": [
         {
           "title": "เข้าใจสิ่งที่เราเลือก",
           "body": "ทำไมจึงเริ่มจากห้องครัว ห้องน้ำ และการซักชุดชั้นใน ติดตามแรงบันดาลใจและแนวคิดที่เชื่อมบรรจุภัณฑ์ทั้งสามเข้าด้วยกัน"
         },
         {
-          "title": "ดูรายละเอียดควบคู่กับเอกสาร",
-          "body": "ดูขวดและฉลากอย่างใกล้ชิด แล้วอ่านข้อความคัดย่อจากเอกสารแจ้งข้อเท็จจริงที่ตรงกับผลิตภัณฑ์ เพื่อแยกข้อมูลการออกแบบออกจากบันทึกผลิตภัณฑ์"
+          "title": "รู้จักบรรจุภัณฑ์และการใช้",
+          "body": "ดูรายละเอียดขวดและฉลาก พร้อมอ่านการใช้งาน สารสำคัญ และข้อควรระวังของแต่ละผลิตภัณฑ์"
         },
         {
           "title": "ติดตามการเปิดตัวในไทย",
@@ -1934,20 +1745,20 @@ const depthCopy: Record<Locale, SiteCopy['depth']> = {
       "bottle": "ขวดไหล่มนฝาเปิดปิด"
     },
     "reading": {
-      "title": "เอกสารแต่ละแบบ ตอบคำถามต่างกัน",
-      "intro": "แยกดูรูปลักษณ์ ข้อมูลที่แจ้ง และคำแนะนำการใช้งาน เพื่อค้นหาคำตอบที่ต้องการได้ชัดเจนขึ้น",
+      "title": "เข้าใจการดูแลผ่านรายละเอียดบรรจุภัณฑ์",
+      "intro": "เริ่มจากเลือกให้ตรงกับการใช้งาน แล้วอ่านฉลากและวิธีใช้ของแต่ละผลิตภัณฑ์",
       "items": [
         {
-          "title": "บรรจุภัณฑ์: คือผลิตภัณฑ์ใด",
-          "body": "เริ่มจากชื่อ การใช้งาน และปริมาณ แล้วดูขวดและวิธีเปิด ภาพปัจจุบันเป็นตัวอย่างการออกแบบ สามารถเปิดภาพบรรจุภัณฑ์เต็มในหน้าผลิตภัณฑ์เพื่อดูรายละเอียด"
+          "title": "รูปแบบขวด: ใช้ดูแลส่วนไหน?",
+          "body": "ขวดสเปรย์สองรายการใช้สำหรับทำความสะอาดบ้านและห้องน้ำตามประเภทของผลิตภัณฑ์ ส่วนขวดฝาเปิดใช้ซักชุดชั้นใน เลือกให้ตรงกับงานและไม่ผสมผลิตภัณฑ์เข้าด้วยกัน"
         },
         {
-          "title": "เอกสารแจ้งข้อเท็จจริง: ตรงกับรายการใด",
-          "body": "ผลิตภัณฑ์ทำความสะอาดอเนกประสงค์ตรงกับ สค 99/2569 และผลิตภัณฑ์ซักผ้าสำหรับชุดชั้นในตรงกับ สค 95/2569 ตรวจชื่อ เลขที่ และวันที่ โดยไม่ใช้เอกสารของผลิตภัณฑ์หนึ่งอ้างแทนทั้งคอลเลกชัน"
+          "title": "ฉลาก: ควรดูอะไรบ้าง?",
+          "body": "ตรวจสอบชื่อผลิตภัณฑ์ ปริมาณ 500 มล. และพื้นที่ใช้งาน จากนั้นอ่านส่วนประกอบและข้อควรระวัง ภาพแบบบรรจุภัณฑ์ช่วยให้แยกแต่ละรายการได้ชัดเจน"
         },
         {
-          "title": "การใช้งาน: ควรยึดคำแนะนำใด",
-          "body": "ปฏิบัติตามฉลากฉบับสุดท้ายที่มาพร้อมผลิตภัณฑ์จริง ตรวจปริมาณ วิธีใช้ และขอบเขตการใช้งานของแต่ละผลิตภัณฑ์ สำหรับเสื้อผ้าให้อ่านป้ายดูแลผ้าร่วมด้วย"
+          "title": "การใช้: เริ่มอย่างไร?",
+          "body": "ปฏิบัติตามฉลากของแต่ละผลิตภัณฑ์ รวมถึงวัสดุที่เหมาะสม ปริมาณใช้ และข้อควรระวัง หากไม่แน่ใจว่าพื้นผิวใช้ได้หรือไม่ ให้ทดสอบในจุดที่ไม่สะดุดตาก่อน"
         }
       ]
     },
@@ -1960,8 +1771,8 @@ const depthCopy: Record<Locale, SiteCopy['depth']> = {
           "body": "หน้าผลิตภัณฑ์แสดงบรรจุภัณฑ์ ประเภทการใช้งาน และรายละเอียดของผลิตภัณฑ์เปิดตัวทั้งสาม ขนาด 500 มล."
         },
         {
-          "title": "เอกสารผลิตภัณฑ์ · มีข้อความคัดย่อสองรายการ",
-          "body": "ดูข้อความคัดย่อจากเอกสารแจ้งข้อเท็จจริงของผลิตภัณฑ์ทำความสะอาดอเนกประสงค์และผลิตภัณฑ์ซักผ้าสำหรับชุดชั้นในได้ในหน้าแนวคิดของเรา แต่ละเอกสารตรงกับผลิตภัณฑ์นั้นโดยเฉพาะ"
+          "title": "รายละเอียดบรรจุภัณฑ์ · ดูได้แล้ว",
+          "body": "ดูรายละเอียดขวดและฉลาก พร้อมอ่านการใช้งาน สารสำคัญ และข้อควรระวังของแต่ละผลิตภัณฑ์"
         },
         {
           "title": "การจำหน่ายและการติดต่อ · รอประกาศ",
@@ -1975,6 +1786,83 @@ const depthCopy: Record<Locale, SiteCopy['depth']> = {
         "ชื่อบริษัทหรือองค์กร ตลาดที่ดำเนินงาน และประเภทธุรกิจ",
         "ผลิตภัณฑ์ที่สนใจและรูปแบบความร่วมมือ เช่น ค้าปลีก จัดจำหน่าย หรือเนื้อหา",
         "ช่องทาง พื้นที่ และช่วงเวลาที่วางแผนไว้ เพื่อให้กำหนดขอบเขตการพูดคุยได้ชัดเจน"
+      ]
+    }
+  },
+  "ja": {
+    "home": {
+      "title": "ブランドから、製品の細部へ。",
+      "intro": "まず用途を確かめ、製品ごとのラベルと使用方法をお読みください。",
+      "items": [
+        {
+          "title": "私たちの選択を知る",
+          "body": "なぜキッチン、浴室、下着の洗濯から始めるのか。着想から、3つのパッケージをつなぐ工夫までをご紹介します。"
+        },
+        {
+          "title": "パッケージと使い方",
+          "body": "ボトルとラベルを近くで見ながら、用途、主要成分、使用上の注意をご確認ください。"
+        },
+        {
+          "title": "タイでの発売に向けて",
+          "body": "現在ご覧いただける情報と、発売や公式連絡先の今後の案内をご確認いただけます。"
+        }
+      ]
+    },
+    "story": {
+      "closingBody": [
+        "ケア用品は見分けやすく、日々の暮らしになじむものであってほしい。キッチン、浴室、下着の洗濯。それぞれの家事に対応する3つの製品で、選ぶときから用途が伝わることを目指しています。",
+        "白いボトルと青緑のマークでシリーズをつなぎ、ボトルの形と正面ラベルにはそれぞれの特徴を残します。その共通点と違いが、家の中での置き場所を考えるきっかけになります。"
+      ]
+    },
+    "comparison": {
+      "title": "同じ500 ml、それぞれの用途。",
+      "intro": "まず洗う対象に合わせて選び、製品ごとの表示と使い方をご確認ください。同じ容量でも、用途や使用方法は異なります。",
+      "format": "容器の形",
+      "spray": "トリガースプレーボトル",
+      "bottle": "丸い肩のフリップトップボトル"
+    },
+    "reading": {
+      "title": "パッケージから知る、日々のケア。",
+      "intro": "まず用途を確かめ、製品ごとのラベルと使用方法をお読みください。",
+      "items": [
+        {
+          "title": "ボトル：どのケアに使う？",
+          "body": "2つのスプレーボトルは、それぞれ住まいと浴室の清掃に。フリップトップのボトルはデリケートな衣類の洗濯に。用途に合わせて選び、製品を混ぜないでください。"
+        },
+        {
+          "title": "ラベル：何を確認する？",
+          "body": "製品名、500 mlの容量、使用場所を確認したうえで、成分と注意事項をお読みください。パッケージのデザイン図版でも各製品を見分けられます。"
+        },
+        {
+          "title": "使用：何から始める？",
+          "body": "対象素材、使用量、注意事項など、各製品の表示に従ってください。適合が不明な表面は、目立たない場所で先にお試しください。"
+        }
+      ]
+    },
+    "preparation": {
+      "title": "最初の発売に向けた案内。",
+      "intro": "現在公開している情報と、今後お知らせする内容をまとめています。",
+      "items": [
+        {
+          "title": "製品プレビュー · 公開中",
+          "body": "最初の3製品、各500 mlのパッケージ、用途区分、細部を製品ページでご覧いただけます。"
+        },
+        {
+          "title": "パッケージの詳細 · 掲載中",
+          "body": "ボトルとラベルを近くで見ながら、用途、主要成分、使用上の注意をご確認ください。"
+        },
+        {
+          "title": "発売・連絡先 · 後日ご案内",
+          "body": "発売日、購入先、公式メール、Instagram、Facebook、TikTokの連絡先は、準備が整い次第更新します。"
+        }
+      ]
+    },
+    "business": {
+      "title": "今後のお取引のご相談に向けて",
+      "items": [
+        "会社・団体名、対象市場、事業の種類。",
+        "関心のある製品と、小売・流通・コンテンツなど希望する協業の内容。",
+        "想定する販売経路、地域、時期など、ご相談の範囲が分かる情報。"
       ]
     }
   }

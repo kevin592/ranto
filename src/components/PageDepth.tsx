@@ -11,7 +11,7 @@ export function ProductComparison({ t, onSelect }: { t: SiteCopy; onSelect: (id:
   return <section className="product-comparison section-wrap" id="compare"><div className="section-heading"><h2>{t.depth.comparison.title}</h2><p>{t.depth.comparison.intro}</p></div><div className="comparison-columns">{productIds.map(id => <article key={id}><h3>{t.products[id].name}</h3><dl><div><dt>{t.productUI.usage}</dt><dd>{t.products[id].uses.join(' / ')}</dd></div><div><dt>{t.depth.comparison.format}</dt><dd>{t.depth.comparison[products[id].format]}</dd></div><div><dt>{t.productUI.volume}</dt><dd>{products[id].volume}</dd></div></dl><button className="text-link" onClick={() => onSelect(id)} aria-label={`${t.productUI.details}: ${t.products[id].name}`}>{t.productUI.details}<ArrowUpRight size={18} aria-hidden="true" /></button></article>)}</div></section>
 }
 
-export function EvidenceReadingGuide({ t }: { t: SiteCopy }) {
+export function PackagingReadingGuide({ t }: { t: SiteCopy }) {
   return <section className="evidence-reading section-wrap"><div className="section-heading"><h2>{t.depth.reading.title}</h2><p>{t.depth.reading.intro}</p></div><ol>{t.depth.reading.items.map((item, i) => <li key={item.title}><span className="reading-number" aria-hidden="true">0{i + 1}</span><div><h3>{item.title}</h3><p>{item.body}</p></div></li>)}</ol></section>
 }
 
