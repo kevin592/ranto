@@ -8,7 +8,7 @@ const copySource = await readFile(path.join(projectDir, 'src/content.ts'), 'utf8
 const copyModule = ts.transpileModule(copySource, { compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 } }).outputText
 const { copy } = await import('data:text/javascript;base64,' + Buffer.from(copyModule).toString('base64'))
 const outputDir = path.resolve(projectDir, process.argv[2] ?? 'dist')
-const siteUrl = new URL('https://kevin592.github.io/ranto/')
+const siteUrl = new URL('https://canvasourse.com/')
 const pages = {
   'index.html': 'home',
   'story.html': 'story',
@@ -116,7 +116,7 @@ async function checkReference(reference, source, { documentRelative = false, mod
   if (!value) return
   if (value.startsWith('/')) {
     if (!value.startsWith(siteUrl.pathname)) {
-      fail(source, 'Root-absolute URL breaks the /ranto/ deployment: ' + reference)
+      fail(source, 'Root-absolute URL does not resolve on the deployed site: ' + reference)
     }
     value = value.startsWith(siteUrl.pathname) ? value.slice(siteUrl.pathname.length) : value.slice(1)
     documentRelative = true
@@ -269,7 +269,7 @@ async function checkJavaScript(content, file) {
         fail(file, 'Bundled pending contact channel must not define href: ' + literal(properties.id))
       }
     }
-    if (value && (/^(?:(?:\.\/)?(?:images|fonts|assets|documents)\/|\/(?:ranto\/)?(?:images|fonts|assets|documents)\/)/.test(value) || value.startsWith(siteUrl.href))) {
+    if (value && (/^(?:(?:\.\/)?(?:images|fonts|assets|documents)\/|\/(?:images|fonts|assets|documents)\/)/.test(value) || value.startsWith(siteUrl.href))) {
       checks.push(checkReference(value, file, { documentRelative: true }))
     }
     ts.forEachChild(node, visit)

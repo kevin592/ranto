@@ -40,7 +40,7 @@ npm run preview
 
 构建后可运行 `node scripts/export-visuals.mjs <输出目录>`，生成三个产品细节图版及一个包装设计图版的独立 HTML，内嵌所需图片、字体和样式，便于离线查看或导出。
 
-GitHub Actions 在拉取请求中只构建和验证，不部署。合并到 `main`，或在 `main` 手动运行工作流，才会上传并部署本次新构建的完整站点。GitHub Pages 使用 GitHub Actions 作为发布来源，当前地址为 <https://kevin592.github.io/ranto/>。
+GitHub Actions 在拉取请求中只构建和验证，不部署。合并到 `main`，或在 `main` 手动运行工作流，才会上传并部署本次新构建的完整站点。GitHub Pages 使用 GitHub Actions 作为发布来源，正式地址为 <https://canvasourse.com/>。自定义域名须在仓库 Settings → Pages → Custom domain 中填写，并在域名服务商处配置 DNS；使用 Actions 发布时，`CNAME` 文件不起作用。
 
 `dist` 是构建产物。构建会先清空旧产物，再统一生成六个 HTML 和对应资源；不要手工修改脚本哈希或拼接不同构建的页面。静态图片、字体和 `.nojekyll` 由 Vite 从 `public` 一并复制。
 
